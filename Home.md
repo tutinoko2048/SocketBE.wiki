@@ -1,6 +1,6 @@
 # SocketBE documentation
 ### Server
-- [Events](./ServerEvents)
+- [Events](./Events)
 
 ### World
-- [Events](./WorldEvents)
+- [World](./Worlds)
