@@ -1,5 +1,0 @@
-- playerJoin
-- playerLeave
-- playerMessage
-- packetReceive
-- ...
