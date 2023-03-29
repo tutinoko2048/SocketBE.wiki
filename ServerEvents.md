@@ -1,4 +1,0 @@
-- serverOpen
-- worldAdd
-- worldRemove
-- packetReceive
