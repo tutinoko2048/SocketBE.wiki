@@ -1,7 +1,11 @@
 # SocketBE documentation
 coming sooooon  
-### Server
-- [Events](./Events)
 
-### World
-- [World](./World)
+## Information 
+### [List of events](./)
+
+## Classes
+
+### [Server](./Server)
+
+### [World](./World)
