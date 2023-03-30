@@ -1,5 +1,4 @@
-# List of events
-  
+Events used in `<Server>.events`
 - ServerOpen  
 `void`
 
