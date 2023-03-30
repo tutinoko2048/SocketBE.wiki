@@ -1,11 +1,20 @@
 # SocketBE documentation
 coming sooooon  
 
-## Information 
-### [List of events](./)
+### [List of events](./List-of-Events)
 
 ## Classes
-
 ### [Server](./Server)
 
 ### [World](./World)
+
+### Events
+
+### ScoreboardManager
+
+### ScoreboardObjective
+
+### Logger
+
+## Interfaces
+### ServerOption
