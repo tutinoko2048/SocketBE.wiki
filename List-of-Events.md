@@ -1,36 +1,38 @@
+## Events
 Events used in `<Server>.events`
-- ServerOpen  
+
+### ServerOpen  
 `void`
 
-- ServerClose  
+### ServerClose  
 `void`
 
-- WorldAdd  
+### WorldAdd  
 ```ts
 { world: World }
 ```  
 
-- WorldRemove  
+### WorldRemove  
 ```ts
 { world: World }
 ```  
 
-- PacketReceive  
+### PacketReceive  
 ```ts
 { packet: any, world: World }
 ```  
 
-- PlayerJoin  
+### PlayerJoin  
 ```ts
 { players: string[], world: World }
 ```  
 
-- PlayerLeave  
+### PlayerLeave  
 ```ts
 { players: string[], world: World }
 ```  
 
-- PlayerChat  
+### PlayerChat  
 ```ts
 {
   type: 'chat' | 'say' | 'me' | 'tell',
@@ -41,7 +43,7 @@ Events used in `<Server>.events`
 }
 ```
 
-- PlayerTitle  
+### PlayerTitle  
 ```ts
 {
   type: 'title',
@@ -51,8 +53,8 @@ Events used in `<Server>.events`
   world: World
 }
 ```
-- Tick  
+### Tick  
 `void`  
 
-- Error  
+### Error  
 `Error`  
