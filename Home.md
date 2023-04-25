@@ -1,8 +1,7 @@
-# SocketBE documentation
-coming sooooon  
+# SocketBE documentation 
 
 ### [List of events](./wiki:-List-of-Events)
-### [Example 1](./)
+### [Example 1](./example:-give-apple-with-score-conditions)
 
 ## Classes
 ### [Server](./Server)
