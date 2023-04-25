@@ -1,7 +1,8 @@
 # SocketBE documentation
 coming sooooon  
 
-### [List of events](./List-of-Events)
+### [List of events](./wiki:-List-of-Events)
+### [Example 1](./)
 
 ## Classes
 ### [Server](./Server)
