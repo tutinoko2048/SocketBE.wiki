@@ -8,13 +8,16 @@ coming sooooon
 
 ### [World](./World)
 
-### Events
+### [Events](./Events)
 
-### ScoreboardManager
+### [ScoreboardManager](./ScoreboardManager)
 
-### ScoreboardObjective
+### [ScoreboardObjective](./ScoreboardObjective)
 
-### Logger
+### [Logger](./Logger)
 
 ## Interfaces
-### ServerOption
+### [ServerOption](./ServerOption)
+
+## Types
+### [VersionResolvable](./VersionResolvable)
