@@ -1,6 +1,6 @@
 # SocketBE documentation 
 
-- [List of events](./wiki:-List-of-Events)
+- [List of events](./ServerEvents)
 - [Example 1](./example:-give-apple-with-score-conditions)
 
 ## Classes
